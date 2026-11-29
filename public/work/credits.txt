@@ -1,0 +1,16 @@
+Work card image credits
+========================
+
+parking.jpg
+  Photo by Adem Percem on Pexels
+  https://www.pexels.com/photo/spacious-urban-underground-parking-garage-35548884/
+  Free to use under the Pexels license.
+
+jobtracker.jpg
+  Photo by Markus Winkler on Pexels
+  https://www.pexels.com/photo/an-application-paper-on-a-clipboard-beside-pen-and-laptop-4101416/
+  Free to use under the Pexels license.
+
+gigabase.jpg
+  Screenshot of https://www.gigabaseengineering.com/
+  Captured for the portfolio preview of the Gigabase Engineering Services website.
