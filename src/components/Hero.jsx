@@ -67,6 +67,7 @@ export default function Hero({ onOpenContact }) {
                   </span>
                 );
               })}
+              <span className="sr-only">— Full-Stack &amp; Mobile App Developer</span>
             </h1>
 
             <p className="designation mono">{profile.role}</p>

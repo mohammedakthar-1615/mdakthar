@@ -6,7 +6,7 @@
 export const profile = {
   name: 'Mohammed Akthar',
   monogram: 'MA',
-  brandNote: 'junior software developer',
+  brandNote: 'junior software Engineer',
   year: '2026',
   location: 'Madurai, India',
   role: 'Junior Software Engineer',
